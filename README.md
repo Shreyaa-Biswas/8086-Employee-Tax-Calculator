@@ -95,7 +95,9 @@ It collects multiple users’ information like **age**, **salary**, and **job de
 3. Assemble and run:
 
 tasm "8086 Employee Tax Calculator.asm"
+
 tlink "8086 Employee Tax Calculator.obj"
+
 "8086 Employee Tax Calculator.exe"
 
 
