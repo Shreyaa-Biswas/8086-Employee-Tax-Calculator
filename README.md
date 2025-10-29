@@ -1,7 +1,7 @@
 # 💼 8086 Employee Tax Calculator
 
-This project is an **Employee Tax Calculation System** written in **8086 Assembly Language**.  
-It collects multiple users’ information — **age**, **salary**, and **job designation** — then calculates and displays the corresponding **tax** based on specific conditions.  
+This project is an **Employee Tax Calculation System** implemented with **8086 Assembly Language**.  
+It collects multiple users’ information like **age**, **salary**, and **job designation** and then calculates and displays the corresponding **tax** based on specific conditions.  
 
 ---
 
