@@ -1,40 +1,40 @@
-# 💼 8086 Employee Tax Calculator
+# 8086 Employee Tax Calculator
 
 This project is an **Employee Tax Calculation System** implemented with **8086 Assembly Language**.  
 It collects multiple users’ information like **age**, **salary**, and **job designation** and then calculates and displays the corresponding **tax** based on specific conditions.  
 
 ---
 
-## 🚀 Features
+## Features
 
-### 👤 1. User Input
+###  1. User Input
 - Takes the **number of users** to process.
 - For each user, collects:
   - **Age**
   - **Salary**
   - **Job Designation**
 
-### 💰 2. Tax Calculation Rules
+###  2. Tax Calculation Rules
 - **No tax** for job designation **“PRESIDENT”**  
 - **No tax** if age < 18 or salary < 10,000  
 - **5% tax** if salary is between **10,000 and 20,000**  
 - **10% tax** if salary is greater than **20,000**
 
-### 🔢 3. String-to-Number Conversion
+###  3. String-to-Number Conversion
 - Converts ASCII string inputs (age and salary) into integer values manually using loops.
 - Demonstrates low-level arithmetic logic and data handling.
 
-### 💵 4. Tax Computation
+###  4. Tax Computation
 - Performs multiplication and division using **AX**, **BX**, **CX**, and **DX** registers.
 - Stores computed tax values for each user and prints them sequentially.
 
-### 🖥️ 5. Output
+###  5. Output
 - Displays the header **“Calculated taxes:”**
 - Prints calculated tax for each user line by line.
 
 ---
 
-## 🧠 Technical Overview
+##  Technical Overview
 
 | Feature | Implementation Detail |
 |----------|-----------------------|
@@ -47,7 +47,7 @@ It collects multiple users’ information like **age**, **salary**, and **job de
 
 ---
 
-## ⚙️ How It Works
+##  How It Works
 
 1. The program first prompts for the **number of users**.
 2. For each user:
@@ -75,7 +75,7 @@ It collects multiple users’ information like **age**, **salary**, and **job de
 
 ---
 
-## 🧩 Tools & Requirements
+##  Tools & Requirements
 
 - **TASM / MASM Assembler**
 - **DOSBox** or **Emu8086**
@@ -83,7 +83,7 @@ It collects multiple users’ information like **age**, **salary**, and **job de
 
 ---
 
-## 🧭 How to Run
+##  How to Run
 
 1. Clone this repository:
    ```bash
